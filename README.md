@@ -1,11 +1,11 @@
-# Security-AI-Notes
+# Security + AI Field Guide
 
-[![Site](https://github.com/stephenbcollins-2025/Security-AI-Notes/actions/workflows/site.yml/badge.svg)](https://github.com/stephenbcollins-2025/Security-AI-Notes/actions/workflows/site.yml)
+[![Site](https://github.com/stephenbcollins-2025/security-ai-field-guide/actions/workflows/site.yml/badge.svg)](https://github.com/stephenbcollins-2025/security-ai-field-guide/actions/workflows/site.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 **A practical field guide to cybersecurity: plain-language concepts, copy-ready commands, and how each one applies at work.**
 
-📖 **Read it as a website:** https://stephenbcollins-2025.github.io/Security-AI-Notes/
+📖 **Read it as a website:** https://stephenbcollins-2025.github.io/security-ai-field-guide/
 
 ## Who it's for
 

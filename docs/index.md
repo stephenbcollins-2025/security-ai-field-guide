@@ -1,9 +1,9 @@
 ---
-title: Security-AI-Notes
+title: "Security + AI Field Guide"
 description: Practical field guide to cybersecurity and AI security, with plain-language concepts, copy-ready commands and how each applies at work.
 ---
 
-# Security-AI-Notes
+# Security + AI Field Guide
 
 A practical field guide to cybersecurity: plain-language concepts, copy-ready commands, and how each one applies at work.
 
@@ -32,4 +32,4 @@ An AI security section covering prompt injection, data poisoning, the OWASP Top 
 
 ## Corrections welcome
 
-Spotted an error? [Open an issue](https://github.com/stephenbcollins-2025/Security-AI-Notes/issues) with the page and a source for the fix.
+Spotted an error? [Open an issue](https://github.com/stephenbcollins-2025/security-ai-field-guide/issues) with the page and a source for the fix.

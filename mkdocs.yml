@@ -1,8 +1,8 @@
-site_name: Security-AI-Notes
+site_name: Security + AI Field Guide
 site_description: Practical field guide to cybersecurity and AI security, with plain-language concepts, copy-ready commands and how each applies at work.
-site_url: https://stephenbcollins-2025.github.io/Security-AI-Notes/
-repo_url: https://github.com/stephenbcollins-2025/Security-AI-Notes
-repo_name: stephenbcollins-2025/Security-AI-Notes
+site_url: https://stephenbcollins-2025.github.io/security-ai-field-guide/
+repo_url: https://github.com/stephenbcollins-2025/security-ai-field-guide
+repo_name: stephenbcollins-2025/security-ai-field-guide
 edit_uri: edit/main/docs/
 copyright: Text licensed under CC BY 4.0
 
