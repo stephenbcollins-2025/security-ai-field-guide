@@ -53,6 +53,7 @@ nav:
       - Cryptography and passwords: cryptography-and-passwords.md
       - Governance, risk and compliance: governance-risk-compliance.md
       - Problem solving: problem-solving.md
+  - AI security: ai-security.md
   - Networking: networking.md
   - Linux:
       - Linux fundamentals: linux-fundamentals.md
