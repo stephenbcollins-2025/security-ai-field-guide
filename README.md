@@ -3,7 +3,7 @@
 [![Site](https://github.com/stephenbcollins-2025/security-ai-field-guide/actions/workflows/site.yml/badge.svg)](https://github.com/stephenbcollins-2025/security-ai-field-guide/actions/workflows/site.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-**A practical field guide to cybersecurity: plain-language concepts, copy-ready commands, and how each one applies at work.**
+**A practical field guide to cybersecurity and AI security: plain-language concepts, copy-ready commands, and how each one applies at work.**
 
 📖 **Read it as a website:** https://stephenbcollins-2025.github.io/security-ai-field-guide/
 
@@ -25,6 +25,7 @@
 | [Cryptography and passwords](docs/cryptography-and-passwords.md) | Encryption, hashing, salting and password auditing |
 | [Governance, risk and compliance](docs/governance-risk-compliance.md) | NIST, ISO/IEC, COBIT, SOX, PII and risk metrics |
 | [Problem solving](docs/problem-solving.md) | Challenging assumptions and reaching a defensible answer |
+| [AI security](docs/ai-security.md) | Prompt injection, the OWASP Top 10 for LLM applications, NIST AI RMF and MITRE ATLAS |
 | **Networking** | |
 | [Networking](docs/networking.md) | Addressing, protocols, ports, the OSI model, topologies and network attacks |
 | **Linux** | |
@@ -46,6 +47,7 @@
 |---|---|
 | **SOC / incident response** | [Attack types](docs/attacks.md) → [Logs and scheduling](docs/logs-and-scheduling.md) → [Text processing](docs/text-processing.md) |
 | **Cloud security** | [Windows, AD and cloud](docs/windows-and-cloud.md) → [Users, groups and permissions](docs/users-groups-permissions.md) |
+| **AI security** | [AI security](docs/ai-security.md) → [Governance, risk and compliance](docs/governance-risk-compliance.md) |
 | **GRC / audit** | [Governance, risk and compliance](docs/governance-risk-compliance.md) → [Acronyms](docs/acronyms.md) |
 | **Systems administration** | [Linux fundamentals](docs/linux-fundamentals.md) → [Backups and archives](docs/backups-and-archives.md) |
 
@@ -57,7 +59,8 @@ See the full [role and task guide](docs/at-work.md).
 - [x] Reorganize into topic pages and publish as a website
 - [x] Fix known factual errors and add primary sources (NIST, MITRE ATT&CK, OWASP, IANA, RFCs) to every page
 - [ ] Line-by-line review of every page against its sources, and merge overlapping sections
-- [ ] Add an AI security section: prompt injection, data poisoning, OWASP Top 10 for LLM applications, NIST AI RMF
+- [x] Add an AI security section: prompt injection, OWASP Top 10 for LLM applications (2025), NIST AI RMF, MITRE ATLAS
+- [ ] Expand the AI section with a hands-on lab write-up and detection ideas for AI tool-call logs
 
 ## Build the site locally
 

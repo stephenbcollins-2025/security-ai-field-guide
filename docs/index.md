@@ -5,7 +5,7 @@ description: Practical field guide to cybersecurity and AI security, with plain-
 
 # Security + AI Field Guide
 
-A practical field guide to cybersecurity: plain-language concepts, copy-ready commands, and how each one applies at work.
+A practical field guide to cybersecurity and AI security: plain-language concepts, copy-ready commands, and how each one applies at work.
 
 **Business readers** get clear explanations of each threat and why it matters. **Analysts and engineers** get the exact commands, ports and procedures.
 
@@ -20,15 +20,12 @@ A practical field guide to cybersecurity: plain-language concepts, copy-ready co
 | [Notable cyber attacks](history.md) | Well-known campaigns and malware families |
 | [Cryptography and passwords](cryptography-and-passwords.md) | Encryption, hashing, salting and password auditing |
 | [Governance, risk and compliance](governance-risk-compliance.md) | NIST, ISO/IEC, COBIT, SOX, PII and risk metrics |
+| [AI security](ai-security.md) | Prompt injection, the OWASP Top 10 for LLM applications, NIST AI RMF and MITRE ATLAS |
 | [Networking](networking.md) | Addressing, protocols, ports, the OSI model and network attacks |
 | [Linux](linux-fundamentals.md) | Commands, users and permissions, logs, cron, backups and Bash |
 | [Windows and cloud](windows-and-cloud.md) | Hardening, Group Policy, PowerShell, Active Directory and Azure |
 | [Security tools](tools.md) | Wireshark, Nmap, Nessus, Metasploit, Burp Suite, Splunk and more |
 | [Acronyms](acronyms.md) | Security acronyms, A to Z |
-
-## Coming next
-
-An AI security section covering prompt injection, data poisoning, the OWASP Top 10 for LLM applications and the NIST AI Risk Management Framework.
 
 ## Corrections welcome
 
