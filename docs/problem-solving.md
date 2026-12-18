@@ -87,4 +87,8 @@ A structured way to challenge assumptions, weigh alternatives and reach a defens
 
 Primary references for this page. When a note here disagrees with one of these, the source wins.
 
+- [US Government, A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis (2009)](https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf)
 - [NIST SP 800-61 Rev. 3, Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- [NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments](https://csrc.nist.gov/pubs/sp/800/30/r1/final)
+- [CIS Critical Security Controls v8.1](https://www.cisecurity.org/controls) (Safeguard 4.8: uninstall or disable unnecessary services)
+- [Linux man pages (systemctl, apt)](https://man7.org/linux/man-pages/)

@@ -304,3 +304,5 @@ Always quote variables (`"$file"`) so names containing spaces are handled as one
 Primary references for this page. When a note here disagrees with one of these, the source wins.
 
 - [GNU Bash Reference Manual](https://www.gnu.org/software/bash/manual/)
+- [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/)
+- [Linux man pages](https://man7.org/linux/man-pages/)
