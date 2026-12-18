@@ -164,3 +164,7 @@ Cyclic Redundancy Check (CRC- A type of algorithm that checks for errors in data
 Primary references for this page. When a note here disagrees with one of these, the source wins.
 
 - [NIST CSRC Glossary](https://csrc.nist.gov/glossary)
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [CVE Program](https://www.cve.org/)
+- [FIRST: Common Vulnerability Scoring System](https://www.first.org/cvss/)
+- [CIS Critical Security Controls v8.1](https://www.cisecurity.org/controls)

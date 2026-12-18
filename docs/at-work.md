@@ -33,3 +33,12 @@ These notes are organized around the tasks security teams actually do. Start fro
 ## A note on safety
 
 Run commands on a lab or test system first. Password-cracking and traffic-capture tools are for systems you own or are authorized to test.
+
+## Sources
+
+Primary references for this page. When a note here disagrees with one of these, the source wins.
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
+- [NIST SP 800-61 Rev. 3, Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [CIS Critical Security Controls v8.1](https://www.cisecurity.org/controls)
